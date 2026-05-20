@@ -1,0 +1,18 @@
+.badge {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 5px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  flex-shrink: 0;
+  line-height: 1.6;
+}
+.sale     { background: var(--orange-light); color: var(--orange); }
+.new      { background: var(--green-light);  color: var(--green); }
+.hot      { background: var(--red-light);    color: var(--red); }
+.limited  { background: var(--purple-light); color: var(--purple); }
+.isl      { background: var(--blue-light);   color: var(--blue); }
+.oos      { background: var(--surface);      color: var(--text-3); }
+.default  { background: var(--surface);      color: var(--text-2); }
